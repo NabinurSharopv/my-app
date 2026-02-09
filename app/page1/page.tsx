@@ -20,7 +20,6 @@ const categories = [
   "Kategoriya 14 — Materialy lakokrasochnye, antikorrozionnye...",
   "Kategoriya 16 — Materialy dlya sadovo-parkovogo i zelenogo stroitel'stva",
   "Kategoriya 17 — Materialy i izdeliya",
-  // Sizning matnda ko'rsatilgan qolganlarni qo'shishingiz mumkin
 ];
 
 const demoData = Array.from({ length: 20 }, (_, i) => ({

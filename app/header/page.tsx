@@ -16,9 +16,9 @@ import {
   Menu,     // ← hamburger uchun
   X,        // ← yopish uchun
 } from "lucide-react";
-
+  
 const navItems = [
-  { href: "/page1", label: "Materiallar" },
+  { href: "/", label: "Materiallar" },
   { href: "/page2", label: "Mashina mexanizmlari" },
   { href: "/page3", label: "Qurilish ishlari" },
   { href: "/page4", label: "Kichik mexanizatsiya" },
